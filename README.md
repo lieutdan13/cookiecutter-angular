@@ -6,7 +6,7 @@ A [Cookiecutter](https://cookiecutter.readthedocs.io/) template for generating o
 
 - **Python 3.8+** with `pip`
 - **Cookiecutter**: `pip install cookiecutter`
-- **Node.js 18, 20, or 22** (you choose during generation)
+- **Node.js 18, 20, 22, or 24** (you choose during generation)
 - **Angular CLI** (optional, installed locally in generated project): `npm install -g @angular/cli`
 
 ## Usage
@@ -33,7 +33,7 @@ Follow the prompts to configure your project.
 | `author_name` | Author's full name | `Your Name` |
 | `author_email` | Author's email address | `you@example.com` |
 | `angular_prefix` | Angular component/directive selector prefix | `app` |
-| `node_version` | Node.js version for devcontainer and CI | `22` (also: `20`, `18`) |
+| `node_version` | Node.js version for devcontainer and CI | `24` (also: `22`, `20`, `18`) |
 | `use_state_management` | State management approach | `signals` (also: `ngrx-signals`) |
 | `use_component_library` | Optional UI component library | `none` (also: `angular-material`, `primeng`) |
 | `use_prettier` | Add Prettier for code formatting | `yes` (also: `no`) |
