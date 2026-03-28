@@ -15,9 +15,12 @@ def remove(path):
 
 
 def run(cmd):
+    print(f"Running: {cmd}")
+    print(f"Working directory: {PROJECT_DIR}")
     result = subprocess.run(cmd, shell=True, cwd=PROJECT_DIR)
     if result.returncode != 0:
         print(f"Command failed: {cmd}")
+        print(f"Error output: {result.stderr}")
         sys.exit(1)
 
 
