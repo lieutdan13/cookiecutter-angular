@@ -1,0 +1,30 @@
+{
+  "name": "{{ cookiecutter.project_name }}",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:{{ cookiecutter.node_version }}",
+  "postCreateCommand": "npm install && npx playwright install --with-deps chromium",
+  "postStartCommand": "{% if cookiecutter.devcontainer_start == 'ng-serve' %}npm start{% else %}sleep infinity{% endif %}",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "angular.ng-template",
+        "dbaeumer.vscode-eslint",
+        {% if cookiecutter.use_prettier == "yes" %}"esbenp.prettier-vscode",
+        {% endif %}"ms-playwright.playwright",
+        "anthropic.claude-code"
+      ],
+      "settings": {
+        "editor.formatOnSave": {% if cookiecutter.use_prettier == "yes" %}true{% else %}false{% endif %},
+        "editor.defaultFormatter": {% if cookiecutter.use_prettier == "yes" %}"esbenp.prettier-vscode"{% else %}null{% endif %},
+        "editor.rulers": [100],
+        "typescript.preferences.importModuleSpecifier": "relative"
+      }
+    }
+  },
+  "forwardPorts": [4200],
+  "portsAttributes": {
+    "4200": {
+      "label": "Angular Dev Server",
+      "onAutoForward": "notify"
+    }
+  }
+}

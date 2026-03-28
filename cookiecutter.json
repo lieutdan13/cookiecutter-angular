@@ -1,0 +1,16 @@
+{
+  "project_name": "My Angular App",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+  "project_description": "An Angular application",
+  "author_name": "Your Name",
+  "author_email": "you@example.com",
+  "angular_prefix": "app",
+  "node_version": ["22", "20", "18"],
+  "use_state_management": ["signals", "ngrx-signals"],
+  "use_component_library": ["none", "angular-material", "primeng"],
+  "use_prettier": ["yes", "no"],
+  "use_husky": ["yes", "no"],
+  "coverage_threshold": "85",
+  "devcontainer_start": ["ng-serve", "sleep-infinity"],
+  "use_github_actions": ["no", "yes"]
+}
